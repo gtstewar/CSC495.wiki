@@ -1,3 +1,6 @@
+### Human test (video)
+https://drive.google.com/file/d/12c5LgeVuH6CAJKypfPC83gH4dDMLdOU0/view
+
 ### 4-AI test
 ```
 +-----------------------------------+
