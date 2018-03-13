@@ -2226,6 +2226,7 @@ Process finished with exit code 0
 ```
 ### 3-Human test
 ```
+C:\Users\amy\Anaconda3\python.exe C:/Users/amy/PycharmProjects/CSC495/src/games/GameRunner.py -g GoFish -p 3
 Welcome to GoooooooooFish
 ---------------------------------------------------------------
 Enter your name Player 1 : 
