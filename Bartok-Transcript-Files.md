@@ -1,4 +1,3 @@
-# Bartok Transcript Files
 ### 4-AI test
 ```
 +-----------------------------------+
