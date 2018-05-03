@@ -1301,3 +1301,1226 @@ Placing your card on top of the pile.
 SNIP!
 Player 2 won the game!
 ```
+
+## 2 Human Players, 2 Computer Players
+```
+C:\Users\amy\Anaconda3\python.exe C:/Users/amy/PycharmProjects/CSC495/SnipSnapSnorem/SnipSnapSnoremRunner.py -p 2 -c 2
+Welcome to Snip Snap Snorem!
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |A    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    A| 
+
+
+Current Hand:
+1. |A    | 2. |4    | 3. |4    | 4. |4    | 5. |5    | 6. |6    | 7. |6    | 8. |8    | 9. |10   | 10.|J    | 11.|J    | 12.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  D  |    |  C  |    |  H  |    |  H  |    |  H  |    |  S  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    A|    |    4|    |    4|    |    4|    |    5|    |    6|    |    6|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |A    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    A| 
+
+
+Current Hand:
+1. |A    | 2. |2    | 3. |3    | 4. |3    | 5. |6    | 6. |8    | 7. |9    | 8. |10   | 9. |J    | 10.|Q    | 11.|Q    | 12.|K    | 13.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  D  |    |  H  |    |  S  |    |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    A|    |    2|    |    3|    |    3|    |    6|    |    8|    |    9|    |   10|    |    J|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |A    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    A| 
+
+
+Current Hand:
+1. |A    | 2. |4    | 3. |5    | 4. |5    | 5. |7    | 6. |7    | 7. |8    | 8. |8    | 9. |9    | 10.|9    | 11.|10   | 12.|J    | 13.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  H  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    A|    |    4|    |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    J|    |    K| 
+
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |4    | 2. |5    | 3. |5    | 4. |7    | 5. |7    | 6. |8    | 7. |8    | 8. |9    | 9. |9    | 10.|10   | 11.|J    | 12.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  H  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    4|    |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    J|    |    K| 
+
+Placing your card on top of the pile.
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |6    | 8. |7    | 9. |7    | 10.|9    | 11.|10   | 12.|Q    | 13.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    6|    |    7|    |    7|    |    9|    |   10|    |    Q|    |    Q| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |4    | 2. |4    | 3. |4    | 4. |5    | 5. |6    | 6. |6    | 7. |8    | 8. |10   | 9. |J    | 10.|J    | 11.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  C  |    |  H  |    |  H  |    |  H  |    |  S  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    4|    |    4|    |    4|    |    5|    |    6|    |    6|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |6    | 5. |8    | 6. |9    | 7. |10   | 8. |J    | 9. |Q    | 10.|Q    | 11.|K    | 12.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  H  |    |  S  |    |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    6|    |    8|    |    9|    |   10|    |    J|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |10   | 10.|J    | 11.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  H  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    J|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |6    | 8. |7    | 9. |7    | 10.|9    | 11.|10   | 12.|Q    | 13.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    6|    |    7|    |    7|    |    9|    |   10|    |    Q|    |    Q| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |4    | 2. |4    | 3. |5    | 4. |6    | 5. |6    | 6. |8    | 7. |10   | 8. |J    | 9. |J    | 10.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  H  |    |  H  |    |  H  |    |  S  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    4|    |    4|    |    5|    |    6|    |    6|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |6    | 5. |8    | 6. |9    | 7. |10   | 8. |J    | 9. |Q    | 10.|Q    | 11.|K    | 12.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  H  |    |  S  |    |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    6|    |    8|    |    9|    |   10|    |    J|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 4
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |10   | 10.|J    | 11.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  H  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    J|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |6    | 8. |7    | 9. |7    | 10.|9    | 11.|10   | 12.|Q    | 13.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    6|    |    7|    |    7|    |    9|    |   10|    |    Q|    |    Q| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |4    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    4| 
+
+
+Current Hand:
+1. |4    | 2. |5    | 3. |6    | 4. |6    | 5. |8    | 6. |10   | 7. |J    | 8. |J    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  H  |    |  H  |    |  S  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    4|    |    5|    |    6|    |    6|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |5    | 2. |6    | 3. |6    | 4. |8    | 5. |10   | 6. |J    | 7. |J    | 8. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  H  |    |  S  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    6|    |    6|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 2
+Placing your card on top of the pile.
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |6    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    6| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |6    | 5. |8    | 6. |9    | 7. |10   | 8. |J    | 9. |Q    | 10.|Q    | 11.|K    | 12.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  H  |    |  S  |    |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    6|    |    8|    |    9|    |   10|    |    J|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 4
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |6    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    6| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |10   | 10.|J    | 11.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  H  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    J|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |6    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    6| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |6    | 8. |7    | 9. |7    | 10.|9    | 11.|10   | 12.|Q    | 13.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    6|    |    7|    |    7|    |    9|    |   10|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |6    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    6| 
+
+
+Current Hand:
+1. |5    | 2. |6    | 3. |8    | 4. |10   | 5. |J    | 6. |J    | 7. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  S  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    6|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 2
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |5    | 2. |8    | 3. |10   | 4. |J    | 5. |J    | 6. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  D  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    8|    |   10|    |    J|    |    J|    |    K| 
+
+Card to Play > 5
+Placing your card on top of the pile.
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |J    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    J| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |8    | 5. |9    | 6. |10   | 7. |J    | 8. |Q    | 9. |Q    | 10.|K    | 11.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  H  |    |  S  |    |  S  |    |  S  |    |  H  |    |  C  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    8|    |    9|    |   10|    |    J|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 7
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |J    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    J| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |10   | 10.|J    | 11.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  H  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    J|    |    K| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |J    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    J| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |7    | 8. |7    | 9. |9    | 10.|10   | 11.|Q    | 12.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    7|    |    7|    |    9|    |   10|    |    Q|    |    Q| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |J    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    J| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |10   | 4. |J    | 5. |K    | 
+   |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  D  |    |  D  |    |  S  |    |  S  | 
+   |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    8|    |   10|    |    J|    |    K| 
+
+Card to Play > 4
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |5    | 2. |8    | 3. |10   | 4. |K    | 
+   |     |    |     |    |     |    |     | 
+   |  H  |    |  D  |    |  D  |    |  S  | 
+   |     |    |     |    |     |    |     | 
+   |    5|    |    8|    |   10|    |    K| 
+
+Card to Play > 3
+Placing your card on top of the pile.
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |10   | 
+   |     | 
+   |  D  | 
+   |     | 
+   |   10| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |8    | 5. |9    | 6. |10   | 7. |Q    | 8. |Q    | 9. |K    | 10.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  H  |    |  S  |    |  S  |    |  S  |    |  H  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    8|    |    9|    |   10|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 6
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |10   | 
+   |     | 
+   |  H  | 
+   |     | 
+   |   10| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |10   | 10.|K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  S  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |   10|    |    K| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |10   | 
+   |     | 
+   |  S  | 
+   |     | 
+   |   10| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |7    | 8. |7    | 9. |9    | 10.|10   | 11.|Q    | 12.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    7|    |    7|    |    9|    |   10|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |2    | 2. |2    | 3. |2    | 4. |3    | 5. |3    | 6. |5    | 7. |7    | 8. |7    | 9. |9    | 10.|Q    | 11.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    2|    |    3|    |    3|    |    5|    |    7|    |    7|    |    9|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |K    | 
+   |     |    |     |    |     | 
+   |  H  |    |  D  |    |  S  | 
+   |     |    |     |    |     | 
+   |    5|    |    8|    |    K| 
+
+Card to Play > 3
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |8    | 5. |9    | 6. |Q    | 7. |Q    | 8. |K    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  H  |    |  S  |    |  S  |    |  S  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    8|    |    9|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |2    | 2. |2    | 3. |3    | 4. |3    | 5. |5    | 6. |7    | 7. |7    | 8. |9    | 9. |Q    | 10.|Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  C  |    |  C  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    2|    |    3|    |    3|    |    5|    |    7|    |    7|    |    9|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |K    | 
+   |     |    |     |    |     | 
+   |  H  |    |  D  |    |  S  | 
+   |     |    |     |    |     | 
+   |    5|    |    8|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |3    | 2. |3    | 3. |8    | 4. |9    | 5. |Q    | 6. |Q    | 7. |K    | 8. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  S  |    |  S  |    |  S  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    3|    |    3|    |    8|    |    9|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |2    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    2| 
+
+
+Current Hand:
+1. |2    | 2. |3    | 3. |3    | 4. |5    | 5. |7    | 6. |7    | 7. |9    | 8. |Q    | 9. |Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  C  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    2|    |    3|    |    3|    |    5|    |    7|    |    7|    |    9|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |3    | 2. |3    | 3. |5    | 4. |7    | 5. |7    | 6. |9    | 7. |Q    | 8. |Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    3|    |    3|    |    5|    |    7|    |    7|    |    9|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |3    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    3| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |K    | 
+   |     |    |     |    |     | 
+   |  H  |    |  D  |    |  S  | 
+   |     |    |     |    |     | 
+   |    5|    |    8|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |3    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    3| 
+
+
+Current Hand:
+1. |3    | 2. |3    | 3. |8    | 4. |9    | 5. |Q    | 6. |Q    | 7. |K    | 8. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  S  |    |  S  |    |  S  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    3|    |    3|    |    8|    |    9|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 3
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |3    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    3| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |3    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    3| 
+
+
+Current Hand:
+1. |3    | 2. |5    | 3. |7    | 4. |7    | 5. |9    | 6. |Q    | 7. |Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  D  |    |  C  |    |  D  |    |  H  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    3|    |    5|    |    7|    |    7|    |    9|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |3    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    3| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |K    | 
+   |     |    |     |    |     | 
+   |  H  |    |  D  |    |  S  | 
+   |     |    |     |    |     | 
+   |    5|    |    8|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |3    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    3| 
+
+
+Current Hand:
+1. |3    | 2. |8    | 3. |9    | 4. |Q    | 5. |Q    | 6. |K    | 7. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  S  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    3|    |    8|    |    9|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |8    | 2. |9    | 3. |Q    | 4. |Q    | 5. |K    | 6. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |    8|    |    9|    |    Q|    |    Q|    |    K|    |    K| 
+
+Card to Play > 4
+Placing your card on top of the pile.
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |Q    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    Q| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |Q    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    Q| 
+
+
+Current Hand:
+1. |5    | 2. |7    | 3. |7    | 4. |9    | 5. |Q    | 6. |Q    | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  C  |    |  D  |    |  H  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    7|    |    7|    |    9|    |    Q|    |    Q| 
+
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |Q    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    Q| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |K    | 
+   |     |    |     |    |     | 
+   |  H  |    |  D  |    |  S  | 
+   |     |    |     |    |     | 
+   |    5|    |    8|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |Q    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    Q| 
+
+
+Current Hand:
+1. |8    | 2. |9    | 3. |Q    | 4. |K    | 5. |K    | 
+   |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  C  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     |    |     | 
+   |    8|    |    9|    |    Q|    |    K|    |    K| 
+
+Card to Play > 3
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |Q    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    Q| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |Q    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    Q| 
+
+
+Current Hand:
+1. |5    | 2. |7    | 3. |7    | 4. |9    | 5. |Q    | 
+   |     |    |     |    |     |    |     |    |     | 
+   |  D  |    |  C  |    |  D  |    |  H  |    |  H  | 
+   |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    7|    |    7|    |    9|    |    Q| 
+
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |5    | 2. |7    | 3. |7    | 4. |9    | 
+   |     |    |     |    |     |    |     | 
+   |  D  |    |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     |    |     | 
+   |    5|    |    7|    |    7|    |    9| 
+
+Placing your card on top of the pile.
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |5    | 2. |8    | 3. |K    | 
+   |     |    |     |    |     | 
+   |  H  |    |  D  |    |  S  | 
+   |     |    |     |    |     | 
+   |    5|    |    8|    |    K| 
+
+Card to Play > 1
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |8    | 2. |9    | 3. |K    | 4. |K    | 
+   |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     | 
+   |    8|    |    9|    |    K|    |    K| 
+
+Card to Play > 2
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |5    | 2. |5    | 3. |7    | 4. |7    | 5. |8    | 6. |8    | 7. |9    | 8. |9    | 9. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  C  |    |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |7    | 2. |7    | 3. |9    | 
+   |     |    |     |    |     | 
+   |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     | 
+   |    7|    |    7|    |    9| 
+
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |8    | 2. |K    | 
+   |     |    |     | 
+   |  D  |    |  S  | 
+   |     |    |     | 
+   |    8|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |8    | 2. |9    | 3. |K    | 4. |K    | 
+   |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     | 
+   |    8|    |    9|    |    K|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |5    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    5| 
+
+
+Current Hand:
+1. |5    | 2. |7    | 3. |7    | 4. |8    | 5. |8    | 6. |9    | 7. |9    | 8. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    5|    |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |7    | 2. |7    | 3. |8    | 4. |8    | 5. |9    | 6. |9    | 7. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |  S  |    |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     |    |     | 
+   |    7|    |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+Placing your card on top of the pile.
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |7    | 
+   |     | 
+   |  S  | 
+   |     | 
+   |    7| 
+
+
+Current Hand:
+1. |7    | 2. |7    | 3. |9    | 
+   |     |    |     |    |     | 
+   |  C  |    |  D  |    |  H  | 
+   |     |    |     |    |     | 
+   |    7|    |    7|    |    9| 
+
+Placing your card on top of the pile.
+SNIP!
+------------------------------------------------------
+Player 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |7    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    7| 
+
+
+Current Hand:
+1. |8    | 2. |K    | 
+   |     |    |     | 
+   |  D  |    |  S  | 
+   |     |    |     | 
+   |    8|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Player 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |7    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    7| 
+
+
+Current Hand:
+1. |8    | 2. |9    | 3. |K    | 4. |K    | 
+   |     |    |     |    |     |    |     | 
+   |  S  |    |  S  |    |  H  |    |  C  | 
+   |     |    |     |    |     |    |     | 
+   |    8|    |    9|    |    K|    |    K| 
+
+Card to Play > 1
+You don't have any matches for this turn! :(
+------------------------------------------------------
+Computer 0's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |7    | 
+   |     | 
+   |  C  | 
+   |     | 
+   |    7| 
+
+
+Current Hand:
+1. |7    | 2. |8    | 3. |8    | 4. |9    | 5. |9    | 6. |K    | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |  H  |    |  C  |    |  H  |    |  D  |    |  C  |    |  D  | 
+   |     |    |     |    |     |    |     |    |     |    |     | 
+   |    7|    |    8|    |    8|    |    9|    |    9|    |    K| 
+
+Placing your card on top of the pile.
+SNAP!
+------------------------------------------------------
+Computer 1's turn
+Choose a card from your hand with the same rank as the following card by typing in the corresponding number.
+If not, select any card in your hand.
+1. |7    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    7| 
+
+
+Current Hand:
+1. |7    | 2. |9    | 
+   |     |    |     | 
+   |  D  |    |  H  | 
+   |     |    |     | 
+   |    7|    |    9| 
+
+Placing your card on top of the pile.
+SNOREM! You will start the next round! Choose any card from your hand by typing in the corresponding number.
+
+Current Hand:
+1. |9    | 
+   |     | 
+   |  H  | 
+   |     | 
+   |    9| 
+
+Placing your card on top of the pile.
+Computer 1 won the game!
+```
