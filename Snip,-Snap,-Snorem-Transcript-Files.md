@@ -1,4 +1,5 @@
 ## 3 Human Players
+
 C:\Users\amy\Anaconda3\python.exe C:/Users/amy/PycharmProjects/CSC495/SnipSnapSnorem/SnipSnapSnoremRunner.py -p 3 -c 0
 Welcome to Snip Snap Snorem!
 ------------------------------------------------------
