@@ -8,20 +8,20 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |4    | 
+1. |K    | 
    |     | 
-   |  D  | 
+   |  C  | 
    |     | 
-   |    4| 
+   |    K| 
 
-stand OR change > change
+stand OR change > stand
 You are ending this turn with
 Current Hand:
-1. |J    | 
+1. |K    | 
    |     | 
-   |  S  | 
+   |  C  | 
    |     | 
-   |    J| 
+   |    K| 
 
 ------------------------------------------------------
 Player 1's turn
@@ -29,18 +29,18 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |4    | 
+1. |3    | 
    |     | 
    |  D  | 
    |     | 
-   |    4| 
+   |    3| 
 
 stand OR change > change
 You are ending this turn with
 Current Hand:
 1. |A    | 
    |     | 
-   |  C  | 
+   |  D  | 
    |     | 
    |    A| 
 
@@ -50,11 +50,11 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |4    | 
+1. |3    | 
    |     | 
    |  D  | 
    |     | 
-   |    4| 
+   |    3| 
 
 stand OR change > change
 You are ending this turn with
@@ -66,6 +66,8 @@ Current Hand:
    |    J| 
 
 This round's winner is Player 1!
+Starting next round...
+
 Welcome to Chase The Ace!
 ------------------------------------------------------
 Player 0's turn
@@ -73,20 +75,20 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |3    | 
+1. |10   | 
    |     | 
-   |  H  | 
+   |  D  | 
    |     | 
-   |    3| 
+   |   10| 
 
-stand OR change > change
+stand OR change > stand
 You are ending this turn with
 Current Hand:
-1. |A    | 
+1. |10   | 
    |     | 
-   |  H  | 
+   |  D  | 
    |     | 
-   |    A| 
+   |   10| 
 
 ------------------------------------------------------
 Player 1's turn
@@ -94,14 +96,26 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |3    | 
+1. |7    | 
    |     | 
-   |  H  | 
+   |  D  | 
    |     | 
-   |    3| 
+   |    7| 
 
-stand OR change > change
+stand OR change > stand
 You are ending this turn with
+Current Hand:
+1. |7    | 
+   |     | 
+   |  D  | 
+   |     | 
+   |    7| 
+
+------------------------------------------------------
+Player 2's turn
+The goal of the game is to have the Ace card or a card that is closest in rank to Ace, where 2 is the lowest and Ace is the highest.
+If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
+
 Current Hand:
 1. |4    | 
    |     | 
@@ -109,28 +123,18 @@ Current Hand:
    |     | 
    |    4| 
 
-------------------------------------------------------
-Player 2's turn
-The goal of the game is to have the Ace card or a card that is closest in rank to Ace, where 2 is the lowest and Ace is the highest.
-If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
-
-Current Hand:
-1. |3    | 
-   |     | 
-   |  H  | 
-   |     | 
-   |    3| 
-
 stand OR change > change
 You are ending this turn with
 Current Hand:
-1. |9    | 
+1. |3    | 
    |     | 
-   |  H  | 
+   |  C  | 
    |     | 
-   |    9| 
+   |    3| 
 
 This round's winner is Player 0!
+Starting next round...
+
 Welcome to Chase The Ace!
 ------------------------------------------------------
 Player 0's turn
@@ -138,20 +142,20 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |Q    | 
+1. |8    | 
    |     | 
-   |  C  | 
+   |  H  | 
    |     | 
-   |    Q| 
+   |    8| 
 
 stand OR change > stand
 You are ending this turn with
 Current Hand:
-1. |Q    | 
+1. |8    | 
    |     | 
-   |  C  | 
+   |  H  | 
    |     | 
-   |    Q| 
+   |    8| 
 
 ------------------------------------------------------
 Player 1's turn
@@ -159,20 +163,20 @@ The goal of the game is to have the Ace card or a card that is closest in rank t
 If you would like to keep your card, type 'stand'. If you would like to swap cards with the next player, type 'change'.
 
 Current Hand:
-1. |5    | 
+1. |10   | 
    |     | 
-   |  D  | 
+   |  H  | 
    |     | 
-   |    5| 
+   |   10| 
 
-stand OR change > change
+stand OR change > stand
 You are ending this turn with
 Current Hand:
-1. |K    | 
+1. |10   | 
    |     | 
-   |  D  | 
+   |  H  | 
    |     | 
-   |    K| 
+   |   10| 
 
 ------------------------------------------------------
 Player 2's turn
@@ -182,21 +186,22 @@ If you would like to keep your card, type 'stand'. If you would like to swap car
 Current Hand:
 1. |5    | 
    |     | 
-   |  D  | 
+   |  C  | 
    |     | 
    |    5| 
 
 stand OR change > change
 You are ending this turn with
 Current Hand:
-1. |A    | 
+1. |4    | 
    |     | 
-   |  S  | 
+   |  C  | 
    |     | 
-   |    A| 
+   |    4| 
 
-This round's winner is Player 2!
-['Player 0', 'Player 1', 'Player 2'] wins the game! Congratulations!
+This round's winner is Player 1!
+
+['Player 1'] wins the game! Congratulations!
 
 Process finished with exit code 0
 ```
