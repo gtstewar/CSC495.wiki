@@ -201,7 +201,7 @@ Current Hand:
 
 This round's winner is Player 1!
 
-['Player 1'] wins the game! Congratulations!
+['Player 1'] is the overall winner of the game! Congratulations!
 
 Process finished with exit code 0
 ```
